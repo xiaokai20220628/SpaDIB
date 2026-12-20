@@ -26,12 +26,3 @@ Each run writes three CSV files and three PNG maps to `experiments/idc/results/`
 | `drug_sensitivity` | Sensitivity to ICL1100013, FTY-720 and AZ20 | 2e |
 
 Predictions may differ from the figure. Numerical libraries and GPU hardware can affect floating-point results.
-
-## Included data
-
-- [idc.npz](experiments/idc/data/idc.npz) contains tissue and reference expression, spatial coordinates, ordered identifiers, cell annotations, measured log IC50 values and preprocessing constants.
-- [neighbors_10.npz](experiments/idc/data/neighbors_10.npz) contains the input pooling matrix. The spatial diffusion graph uses six nearest neighbors.
-- [noise.npz](experiments/idc/data/noise.npz) fixes the Gaussian draws used in posterior sampling and the projected noise in the reverse bridge. Each reference perturbation uses the same draws as its baseline.
-- [config.json](experiments/idc/config.json) specifies the input pooling coefficients and the Leiden settings for the ten domains.
-
-The [three checkpoints](experiments/idc/weights/) are tied to these inputs and their original row order. The example loads them for inference. No model fitting is required.
