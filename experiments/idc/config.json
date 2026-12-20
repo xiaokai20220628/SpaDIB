@@ -1,0 +1,26 @@
+{
+  "pooling": {
+    "domains": 4.0,
+    "cells": 3.5,
+    "drugs": 0.5
+  },
+  "clustering": {
+    "method": "leiden",
+    "metric": "cosine",
+    "k": 20,
+    "seed": 23,
+    "resolution": 0.55,
+    "remap": [
+      4,
+      8,
+      2,
+      10,
+      6,
+      3,
+      7,
+      5,
+      9,
+      1
+    ]
+  }
+}

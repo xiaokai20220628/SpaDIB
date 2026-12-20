@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spadib"
+version = "0.1.0"
+description = "Spatial drug sensitivity, cell-type contributions and domains with diffusion bridges"
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+    "torch>=2.6",
+]
+
+[project.optional-dependencies]
+idc = ["pandas>=2", "matplotlib>=3.7", "igraph==1.0.0", "threadpoolctl>=3.1"]
+
+[project.scripts]
+spadib = "spadib.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["spadib*"]
