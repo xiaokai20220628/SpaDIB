@@ -26,3 +26,7 @@ Each run writes three CSV files and three PNG maps to `experiments/idc/results/`
 | `drug_sensitivity` | Sensitivity to ICL1100013, FTY-720 and AZ20 | 2e |
 
 Predictions may differ from the figure. Numerical libraries and GPU hardware can affect floating-point results.
+
+## License
+
+The SpaDIB source code is available under the [BSD 3-Clause License](LICENSE).
